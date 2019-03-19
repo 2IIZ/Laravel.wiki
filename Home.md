@@ -5,6 +5,9 @@ Welcome to the Laravel wiki!
 
 Then you'll have to edit the ".env" file to conect to the DB
 
+# Making an authentification 
+`php artisan make:auth`
+
 ## Making the page in maintenance 
 > **php artisan down** 
 
