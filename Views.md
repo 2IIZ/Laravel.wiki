@@ -1,1 +1,0 @@
-HomeController -> create view.blade.php -> add route
