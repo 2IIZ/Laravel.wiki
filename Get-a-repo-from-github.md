@@ -13,4 +13,3 @@
 		b. Then install libraries
 			i. php composer install --no-scripts
 		c. Generate key 
-php artisan key:generate
